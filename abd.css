@@ -1,0 +1,50 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    background-color: rgb(195, 195, 235);
+}
+label{
+    display: block;
+
+}
+.A{
+    background-color: rgb(241, 247, 243);
+    width: 400px;
+    height: 400px;
+    border-radius: 25px;
+    padding-left: 35px;
+    color: green;
+    
+}
+.B{
+    color: black;
+}
+.name{
+   display: flex; 
+   gap: 20px;
+}
+.EE{
+    width: 88%;
+}
+.FF button{
+    padding: 20px;
+    all: unset;
+    border: 1px solid gray;
+    width: 175px;
+}
+
+.GG{
+    display: flex;
+    width: 350px;
+    height: 85px;
+}
+.II{
+    width: 360px;
+    background-color: rgb(2, 180, 2);
+    height: 28px;
+    border: none;
+    border-radius: 8px;
+    color: aliceblue;
+}
